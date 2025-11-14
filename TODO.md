@@ -1,0 +1,5 @@
+- [x] Check if Vercel CLI is installed
+- [x] Install Vercel CLI if not installed
+- [x] Build the web version of the Expo app using expo export --platform web
+- [ ] Deploy the web-build directory to Vercel (run vercel --prod in PhotoShareWidget directory)
+- [ ] Verify the deployment and provide the URL
